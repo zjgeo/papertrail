@@ -71,7 +71,7 @@ Edit the `RULES` list in `papertrail.py` to tune categories for your naming habi
 
 ## Config
 
-Copy and customize `config.json`:
+Copy `config.example.json` to `config.json` and customize paths:
 
 ```json
 {
